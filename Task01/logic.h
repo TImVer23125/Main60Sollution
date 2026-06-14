@@ -1,0 +1,1 @@
+void snake_shift_right(int* a, int* b, int* c);
